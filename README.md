@@ -1,8 +1,21 @@
+![Employee Management — WEB API](docs/portfolio/cover.svg)
+
 # Employee Management | Web API
 
-**ASP.NET Core · EF Core · JWT**
+`ASP.NET Core` &nbsp; `EF Core` &nbsp; `JWT`
 
 Backend for employee, department, attendance, authentication, dashboard and reporting workflows.
+
+[Start here](#start-here) · [📌 Project Overview (Recruiter Summary)](#project-overview-recruiter-summary) · [🧭 High-Level Request / Response Flow](#high-level-request-response-flow) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Backend showcase | What to explore |
+| :--- | :--- |
+| **Authentication** | Employee management |
+| **Reporting endpoints** | See the implementation and project-specific notes below. |
 
 ## Start here
 
@@ -10,15 +23,15 @@ Pair with the [React frontend](https://github.com/regvedpande/employeereactdemo)
 
 | Code & documentation | Where to start |
 | --- | --- |
-| Core entry point | [Controllers](backend/AssignmentEmployee.Api/AssignmentEmployee.Api/Controllers) |
-| Implementation reference | [Repositories](backend/AssignmentEmployee.Api/AssignmentEmployee.Api/Repositories) |
-| Additional reference | [Migrations](backend/AssignmentEmployee.Api/AssignmentEmployee.Api/Migrations) |
+| Start with | [Controllers](backend/AssignmentEmployee.Api/AssignmentEmployee.Api/Controllers) |
+| Implementation | [Repositories](backend/AssignmentEmployee.Api/AssignmentEmployee.Api/Repositories) |
+| Reference | [Migrations](backend/AssignmentEmployee.Api/AssignmentEmployee.Api/Migrations) |
 
 > Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
 
 ---
 
-## Detailed project notes
+## Implementation guide
 
 A **production-style full-stack application** built with **ASP.NET Core Web API** and **React + TypeScript**, demonstrating **secure authentication, backend-enforced data isolation, reporting, and real-world CRUD workflows**.
 
@@ -307,3 +320,7 @@ Built as a **full-stack portfolio project** to demonstrate real-world system des
 If this project helped you understand **secure full-stack application design**, please consider giving it a ⭐ on GitHub.
 
 ---
+
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
