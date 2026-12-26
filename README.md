@@ -2,6 +2,8 @@
 
 # Employee Management | Web API
 
+[![API build](https://github.com/regvedpande/EmployeeManager/actions/workflows/ci-api.yml/badge.svg)](https://github.com/regvedpande/EmployeeManager/actions/workflows/ci-api.yml)
+
 `ASP.NET Core` &nbsp; `EF Core` &nbsp; `JWT`
 
 Backend for employee, department, attendance, authentication, dashboard and reporting workflows.
