@@ -1,5 +1,7 @@
 ﻿using AssignmentEmployee.Api.Data;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Identity;
+using AssignmentEmployee.Api.Models;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
@@ -27,8 +29,14 @@ builder.Services.AddControllers()
 // ----------------------------------------------------
 // 3. JWT AUTHENTICATION (HEADER-BASED)
 // ----------------------------------------------------
-var jwtKey = "ThisIsMySuperSecretKey1234567890!!"; 
-var key = Encoding.ASCII.GetBytes(jwtKey);
+var jwtKey = builder.Configuration["Jwt:Key"];
+if (string.IsNullOrWhiteSpace(jwtKey) || Encoding.UTF8.GetByteCount(jwtKey) < 32)
+    throw new InvalidOperationException("Configure Jwt__Key with at least 32 bytes of random secret material.");
+var issuer = builder.Configuration["Jwt:Issuer"] ?? throw new InvalidOperationException("JWT issuer is required.");
+var audience = builder.Configuration["Jwt:Audience"] ?? throw new InvalidOperationException("JWT audience is required.");
+var key = Encoding.UTF8.GetBytes(jwtKey);
+builder.Services.AddScoped<IPasswordHasher<User>, PasswordHasher<User>>();
+builder.Services.AddAuthorization();
 
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(options =>
@@ -37,8 +45,11 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
         {
             ValidateIssuerSigningKey = true,
             IssuerSigningKey = new SymmetricSecurityKey(key),
-            ValidateIssuer = false,
-            ValidateAudience = false,
+            ValidateIssuer = true,
+            ValidIssuer = issuer,
+            ValidateAudience = true,
+            ValidAudience = audience,
+            ValidateLifetime = true,
             ClockSkew = TimeSpan.Zero
         };
     });
