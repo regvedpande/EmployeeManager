@@ -1,4 +1,24 @@
-# 🧑‍💼 Employee Management System (EMS)
+# Employee Management | Web API
+
+**ASP.NET Core · EF Core · JWT**
+
+Backend for employee, department, attendance, authentication, dashboard and reporting workflows.
+
+## Start here
+
+Pair with the [React frontend](https://github.com/regvedpande/employeereactdemo). The nested AssignmentEmployee.Api project contains the main API.
+
+| Code & documentation | Where to start |
+| --- | --- |
+| Core entry point | [Controllers](backend/AssignmentEmployee.Api/AssignmentEmployee.Api/Controllers) |
+| Implementation reference | [Repositories](backend/AssignmentEmployee.Api/AssignmentEmployee.Api/Repositories) |
+| Additional reference | [Migrations](backend/AssignmentEmployee.Api/AssignmentEmployee.Api/Migrations) |
+
+> Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
+
+---
+
+## Detailed project notes
 
 A **production-style full-stack application** built with **ASP.NET Core Web API** and **React + TypeScript**, demonstrating **secure authentication, backend-enforced data isolation, reporting, and real-world CRUD workflows**.
 
@@ -287,4 +307,3 @@ Built as a **full-stack portfolio project** to demonstrate real-world system des
 If this project helped you understand **secure full-stack application design**, please consider giving it a ⭐ on GitHub.
 
 ---
-
