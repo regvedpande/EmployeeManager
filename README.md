@@ -324,3 +324,7 @@ If this project helped you understand **secure full-stack application design**, 
 ---
 
 <sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
+
+## Authentication setup
+
+The API requires `Jwt__Key` (at least 32 bytes of random secret material). Existing plaintext demo accounts must be reset or recreated. See the [authentication migration and configuration guide](docs/portfolio/authentication.md) before running the API.
